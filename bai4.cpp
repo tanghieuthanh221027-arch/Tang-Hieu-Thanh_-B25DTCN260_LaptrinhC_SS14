@@ -14,6 +14,7 @@ int main (){
 		printf("arr[%d] = " , i );
 		scanf("%d" , &arr[i]);
 	}
-	
+	printArr(arr , n);
 	return 0 ; 
 }
+
